@@ -23,9 +23,9 @@ counties_2024.geojson
 ```
 
 - **Simulations:** `R1_simulation.py`–`R4_simulation.py` generate the simulated data internally; no external data files are required.
-- **U.S. County-Level Unemployment Rates:** `county_index.csv`, `county_month.csv` and `order_1.mtx` are required. `county_month.csv` contains the prepared monthly county unemployment-rate panel (U.S. Bureau of Labor Statistics, Local Area Unemployment Statistics); `county_index.csv` specifies the county order; `order_1.mtx` contains first-order spatial adjacency. `order_2.mtx`–`order_4.mtx` are optional precomputed adjacency shells, validated if present. Higher orders are constructed from `order_1.mtx`.
+- **U.S. County-Level Unemployment Rates:** We analyse monthly unemployment rates for 3,108 U.S. counties from September 2016 to December 2024, comprising 100 observed maps and 99 monthly transitions. The data are obtained from the Local Area Unemployment Statistics (LAUS) programme of the U.S. Bureau of Labor Statistics (U.S. Bureau of Labor Statistics, 2025).
 
-  We analyse monthly unemployment rates for 3,108 U.S. counties from September 2016 to December 2024, comprising 100 observed maps and 99 monthly transitions. The data are obtained from the Local Area Unemployment Statistics (LAUS) programme of the U.S. Bureau of Labor Statistics (U.S. Bureau of Labor Statistics, 2025).
+  `county_index.csv`, `county_month.csv` and `order_1.mtx` are required. `county_month.csv` contains the prepared monthly county unemployment-rate panel (U.S. Bureau of Labor Statistics, Local Area Unemployment Statistics); `county_index.csv` specifies the county order; `order_1.mtx` contains first-order spatial adjacency. `order_2.mtx`–`order_4.mtx` are optional precomputed adjacency shells, validated if present. Higher orders are constructed from `order_1.mtx`.
 
 - `counties_2024.geojson` provides county boundaries for mapping; it is **not required** to run the forecasting scripts.
 
